@@ -7,7 +7,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     "title": "Post-launch AI-Powered SMS Optimization for Shopify Merchants",
     "subtitle": "Postscript - SMS Marketing Platform",
     "role": "Senior Product Manager",
-    "summary": "Owned post-launch product direction and iteration of Infinity Testing, an AI-powered message optimization system that generated hundreds of brand-aligned message variants and evaluated them against live subscriber segments. Used Brand Center as the brand-voice control layer and preserved merchant review before activation, defining product-specific quality criteria across brand fit, predicted CTR, and earnings-per-message. Infinity Testing campaigns delivered a 28% increase in EPM. In parallel, redesigned subscriber acquisition around SMS compliance and built analytics instrumentation across 18,000+ merchant accounts.",
+    "summary": "Owned post-launch product direction and iteration of Infinity Testing, an AI-powered message optimization system that generated hundreds of brand-aligned message variants and evaluated them against live subscriber segments. Used Brand Center as the brand-voice control layer and preserved merchant review before activation, defining product-specific quality criteria across brand fit, predicted click-through rate (CTR), and earnings-per-message (EPM). Infinity Testing campaigns delivered a 28% increase in EPM. In parallel, redesigned subscriber acquisition around SMS compliance and built analytics instrumentation across 18,000+ merchant accounts.",
     "challenge": "AI-powered message optimization was unproven at scale. Standard A/B testing optimized against a single variant, but with hundreds of thousands of subscribers across different segments, a single 'winning' message was a weak approximation of personalization. Merchants feared AI would generate off-brand copy if not properly constrained. Simultaneously, Texas SB 140 threatened $5,000-per-message penalties for consent-based SMS, and Oregon HB 3865 imposed quiet hours and send limits—regulations that threatened to paralyze the entire SMS channel. The product had to solve three tensions simultaneously: scale vs. authenticity, automation vs. compliance, and data-driven optimization vs. brand trust.",
     "approach": [
       {
@@ -78,7 +78,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     "title": "Unifying a B2B E-Commerce Platform Post-Merger",
     "subtitle": "FORVIA HELLA - B2B E-Commerce Platform",
     "role": "Senior Product Manager",
-    "summary": "The unified catalog delivered €12M+ in first-year cross-sell revenue across 60,000+ workshops following the €400M FORVIA-HELLA merger. The challenge was integrating Faurecia's 15,000+ SKUs into a single-vendor catalog without breaking the existing search and checkout experience. We drove adoption by establishing digital order share as the North Star Metric and redesigning the multi-item checkout flow.",
+    "summary": "The unified catalog delivered €12M+ in first-year cross-sell revenue across 60,000+ workshops following the Faurecia-HELLA combination. The challenge was integrating Faurecia's 15,000+ SKUs into a single-vendor catalog without breaking the existing search and checkout experience. We drove adoption by establishing digital order share as the North Star Metric and redesigning the multi-item checkout flow.",
     "challenge": "HELLA Partner World operated as a single-vendor catalog optimized for lighting and electronics products. Post-merger, three core challenges emerged: integrating Faurecia's 15,000+ SKUs without degrading search/navigation; commercial misalignment with cross-functional stakeholders operating in silos with conflicting priorities; and UX debt in checkout flows optimized for single-vendor ordering that created friction for multi-item, cross-brand purchases.",
     "approach": [
       {
@@ -113,7 +113,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       {
         "title": "Customer Satisfaction",
-        "description": "Improved Net Promoter Score by 22 points post-optimization while maintaining 99.9%+ uptime during integration."
+        "description": "Improved Net Promoter Score by 22 points post-optimization."
       }
     ],
     "keyMetric": {

@@ -1,4 +1,14 @@
-import type { VercelRequest, VercelResponse } from "@vercel/node";
+import type { IncomingMessage, ServerResponse } from "node:http";
+
+// Structural types for the request/response helpers supplied by Vercel.
+interface VercelRequest extends IncomingMessage {
+  body: any;
+}
+
+interface VercelResponse extends ServerResponse {
+  status(statusCode: number): VercelResponse;
+  json(body: unknown): VercelResponse;
+}
 
 const RESEND_API_KEY = process.env.RESEND_API_KEY!;
 const TAVILY_API_KEY = process.env.TAVILY_API_KEY!;
@@ -198,7 +208,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 	const classification = classifyEmail(subject || "", body);
 	let taggedSubject = subject || "(no subject)";
 
-		switch (classification) {
+	switch (classification) {
 		case "interview": {
 			taggedSubject = `[INTERVIEW] ${taggedSubject}`;
 
@@ -222,7 +232,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 			}
 
 			// Re-forward with DPO note appended
-			await forwardEmail(taggedSubject, forwardingBody + dpoNote, from, senderEmail);
+			await forwardEmail(
+				taggedSubject,
+				forwardingBody + dpoNote,
+				from,
+				senderEmail,
+			);
 			break;
 		}
 

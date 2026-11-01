@@ -1,4 +1,14 @@
-import type { VercelRequest, VercelResponse } from "@vercel/node";
+import type { IncomingMessage, ServerResponse } from "node:http";
+
+// Structural types for the request/response helpers supplied by Vercel.
+interface VercelRequest extends IncomingMessage {
+  body: any;
+}
+
+interface VercelResponse extends ServerResponse {
+  status(statusCode: number): VercelResponse;
+  json(body: unknown): VercelResponse;
+}
 
 const RESEND_API_KEY = process.env.RESEND_API_KEY!;
 const GMAIL_ADDRESS = process.env.GMAIL_ADDRESS!;

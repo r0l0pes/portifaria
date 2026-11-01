@@ -48,7 +48,6 @@ const AboutContent = () => {
 		"Power BI",
 		"Tableau",
 		"LLM Workflows",
-		"Voice AI",
 		"Prompt Engineering",
 		"Eval Frameworks",
 	];
@@ -72,16 +71,17 @@ const AboutContent = () => {
 								What I do
 							</h3>
 							<p>
-								I am a Senior Growth Product Manager with 8+ years improving
-								conversion, activation, and retention across B2C e-commerce, B2B
+								I am a Senior Product Manager with 8 years in digital commerce,
+								6 at senior level, improving conversion, activation, and retention
+								across B2C e-commerce, B2B
 								self-serve platforms, and digital products in Europe and LatAm,
-								most recently leading AI-powered growth products at Postscript.
+								most recently owning post-launch direction for AI-powered message optimization at Postscript.
 							</p>
 							<p className="mt-2">
-								I specialize in bringing AI-powered features to market, from
-								designing conversational experiences and LLM workflows to
-								building personalization engines that drive measurable lifts in
-								conversion. My approach pairs structured experimentation
+								My AI product work includes defining evaluation criteria for
+								generated messages, preserving merchant review before activation,
+								and using performance data to guide iteration. My approach pairs
+								structured experimentation
 								(checkout funnels, in-product onboarding, multi-market rollouts)
 								with the discipline to turn ambiguous problems and complex data
 								into product decisions that scale.
@@ -99,7 +99,7 @@ const AboutContent = () => {
 								{[
 									{
 										company: "Postscript (Remote)",
-										path: "Owned post-launch direction and iteration of Infinity Testing for Shopify merchants, with analytics instrumentation across 18,000+ merchant accounts.",
+										path: "Owned post-launch direction and iteration of Infinity Testing, an AI-powered message optimization engine. Separately, built analytics instrumentation across 18,000+ merchant accounts.",
 									},
 									{
 										company: "FORVIA HELLA",
