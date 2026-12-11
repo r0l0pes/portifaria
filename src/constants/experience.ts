@@ -4,7 +4,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "Postscript",
     role: "Senior Product Manager",
-    period: "Jan 2025 – Oct 2026",
+    period: "",
     location: "Remote",
     description: [
       "Owned post-launch product direction and iteration of Infinity Testing, an AI-powered message optimization engine. Defined evaluation criteria across brand fit, predicted click-through rate, and earnings-per-message, while preserving merchant review before activation. Infinity Testing campaigns delivered a 28% increase in earnings-per-message.",
@@ -15,7 +15,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "FORVIA HELLA",
     role: "Senior Product Manager",
-    period: "Mar 2023 – Nov 2024",
+    period: "",
     location: "Berlin",
     description: [
       "Unified Faurecia's 15,000+ SKUs into HELLA Partner World's B2B catalog for 60,000+ workshops; the unified catalog delivered €12M+ in first-year cross-sell revenue.",
@@ -26,7 +26,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "Accenture Brasil (Natura & Co)",
     role: "Senior Product Manager / Digital Commerce",
-    period: "Sep 2020 – Dec 2022",
+    period: "",
     location: "São Paulo, BR",
     description: [
       "Drove a 45% increase in checkout conversion and a 15% reduction in cart abandonment for Natura Brazil, optimizing for a social commerce model where consultant-shared links were the primary acquisition path.",
@@ -37,7 +37,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "C&A Brasil",
     role: "Product Manager",
-    period: "Sep 2018 – Aug 2020",
+    period: "",
     location: "São Paulo, BR",
     description: [
       "Improved mobile checkout and payment presentation, including making installment prices visible by default. The broader checkout programme increased conversion by 28% and reduced cart abandonment by 18%.",
