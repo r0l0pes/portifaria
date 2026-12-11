@@ -8,7 +8,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     "subtitle": "Postscript - SMS Marketing Platform",
     "role": "Senior Product Manager",
     "summary": "Owned post-launch product direction and iteration of Infinity Testing, an AI-powered message optimization system that generated hundreds of brand-aligned message variants and evaluated them against live subscriber segments. Used Brand Center as the brand-voice control layer and preserved merchant review before activation, defining product-specific quality criteria across brand fit, predicted click-through rate (CTR), and earnings-per-message (EPM). Infinity Testing campaigns delivered a 28% increase in EPM. In parallel, redesigned subscriber acquisition around SMS compliance and built analytics instrumentation across 18,000+ merchant accounts.",
-    "challenge": "AI-powered message optimization was unproven at scale. Standard A/B testing optimized against a single variant, but with hundreds of thousands of subscribers across different segments, a single 'winning' message was a weak approximation of personalization. Merchants feared AI would generate off-brand copy if not properly constrained. Simultaneously, Texas SB 140 threatened $5,000-per-message penalties for consent-based SMS, and Oregon HB 3865 imposed quiet hours and send limits—regulations that threatened to paralyze the entire SMS channel. The product had to solve three tensions simultaneously: scale vs. authenticity, automation vs. compliance, and data-driven optimization vs. brand trust.",
+    "challenge": "Standard A/B testing compared a small set of messages. Infinity Testing could explore hundreds of variants, but merchants hesitated to let generated copy speak for their brands. A message could score well on predicted performance and still be wrong for the merchant sending it. The post-launch work was to make brand fit and merchant control part of the product.",
     "approach": [
       {
         "title": "Owned Post-Launch Message Optimization",
@@ -21,10 +21,6 @@ export const CASE_STUDIES: CaseStudy[] = [
       {
         "title": "Built Analytics Instrumentation at Merchant Scale",
         "description": "Designed analytics instrumentation establishing earnings-per-message and click-through rate as primary product KPIs across 18,000+ merchant accounts. Used engagement data to identify SMS-specific decay patterns and prioritize a re-engagement automation roadmap."
-      },
-      {
-        "title": "Turned Compliance Crisis Into Product Advantage",
-        "description": "Influenced product-side compliance strategy during the Texas SB 140 and Oregon HB 3865 regulatory transitions. Supported product-led compliance tools such as quiet-hour controls, auto-enforcement by area code, and opt-out management, positioning Postscript as a platform that protected merchants while competitors rushed to impose compliance costs."
       }
     ],
     "outcomes": [
@@ -39,35 +35,17 @@ export const CASE_STUDIES: CaseStudy[] = [
       {
         "title": "Analytics Scale",
         "description": "Instrumentation deployed across 18,000+ merchant accounts with EPM and CTR established as product-wide primary KPIs."
-      },
-      {
-        "title": "Compliance Leadership",
-        "description": "Contributed to product strategy that turned SMS regulatory crises (Texas SB 140, Oregon HB 3865) into competitive differentiation."
       }
     ],
     "keyMetric": {
       "label": "Earnings Per Message",
       "value": "+28%",
-      "description": "Increase in revenue per SMS sent",
-      "chartData": [
-        {
-          "name": "Static A/B",
-          "value": 100
-        },
-        {
-          "name": "Infinity Testing",
-          "value": 128
-        }
-      ]
+      "description": "Increase in revenue per SMS sent"
     },
     "lessons": [
       {
         "title": "Trust Is the Prerequisite for AI Adoption",
         "description": "Infinity Testing adoption was slower than projected because merchants didn't trust AI-generated copy for their brand voice. Using Brand Center as a prerequisite for AI features and preserving merchant review before activation addressed the trust barrier before asking merchants to adopt AI-generated messaging."
-      },
-      {
-        "title": "Compliance Can Be a Product Moat",
-        "description": "When competitors rushed to impose compliance costs on merchants during the Texas SB 140 panic, Postscript's product-led compliance strategy turned a regulatory crisis into competitive advantage. The lesson: regulation is an opportunity to build trust, not just a risk to mitigate."
       }
     ],
     "slug": "ai-sms-personalization-postscript"
@@ -170,7 +148,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       {
         "title": "Efficiency Gains",
-        "description": "35% reduction in time-to-market for subsequent launches (Argentina 10-12 weeks, later markets 5-6 weeks each) through playbook reuse and shared platform components."
+        "description": "The rollout programme reported a 35% reduction in time to market for subsequent launches. The team reused the Argentina playbook and shared platform components."
       }
     ],
     "keyMetric": {
@@ -181,7 +159,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     "lessons": [
       {
         "title": "Pilot Market Investment Pays Dividends",
-        "description": "Full learning cycle in Argentina (despite smaller market size vs. Mexico) validated the playbook and compressed subsequent launches by 35%. Sequential pilot before parallel execution balanced speed with quality."
+        "description": "Argentina gave us a full localization cycle to test the playbook before using it for subsequent markets. The pilot exposed what needed to be standardized and what had to remain local."
       },
       {
         "title": "Feature Parity Thresholds Prevent Perfectionism",
@@ -196,8 +174,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     "title": "Boosting Mobile Conversion for a Major Fashion Retailer",
     "subtitle": "C&A Brasil - Fashion E-Commerce Platform",
     "role": "Product Manager",
-    "summary": "Achieved +28% checkout conversion and -18% cart abandonment for C&A's mobile e-commerce platform. The primary barrier was systemic: in a Brazilian e-commerce market where over 70% of purchases used instalment plans and credit card penetration was below 50%, displaying lump-sum prices filtered out a significant share of shoppers. We fixed this by repositioning instalment pricing as the default display format alongside a streamlined mobile-first checkout.",
-    "challenge": "Mobile checkout abandonment was high on a platform serving 80%+ mobile traffic. Beyond form friction and poor multi-item cart UX, the core payment barrier was systemic: over 70% of Brazilian e-commerce purchases used instalment plans and card penetration was below 50%, meaning a checkout showing only lump-sum, card-only options was filtering out a significant share of shoppers before they could buy.",
+    "summary": "C&A’s mobile checkout programme recorded 28% higher conversion and 18% lower cart abandonment. Funnel analysis and heatmaps showed friction in address entry, multi-item carts and payment presentation. We tested changes to the flow alongside more visible installment pricing and expanded payment options.",
+    "challenge": "Most traffic was mobile, but shoppers faced long forms and a cart that made it hard to review multiple items. Showing only the lump-sum price also hid installment options that mattered to customers deciding whether they could afford an order.",
     "approach": [
       {
         "title": "Funnel Analysis and Diagnosis",
@@ -209,7 +187,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       {
         "title": "Payment Method Expansion",
-        "description": "Introduced Boleto bancário and repositioned instalment pricing as the default display format (e.g., 'R$120 or 12x R$10' instead of lump sum), removing the payment barrier filtering out credit-constrained shoppers. In a market where 70%+ of purchases are made in parcelas and card penetration was below 50%, showing a lump-sum price was a conversion barrier, not a design choice. Also integrated Mercado Pago as an alternative wallet."
+        "description": "Introduced boleto bancário and made installment pricing visible by default. This addressed payment access alongside the changes to the mobile checkout flow."
       },
       {
         "title": "Experimentation Rigor",
@@ -219,11 +197,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     "outcomes": [
       {
         "title": "Conversion Impact",
-        "description": "+28% conversion rate improvement"
+        "description": "28% higher conversion across the checkout programme."
       },
       {
         "title": "Abandonment Reduction",
-        "description": "-18% cart abandonment reduction"
+        "description": "18% lower cart abandonment across the checkout programme."
       },
       {
         "title": "Career Growth",
@@ -253,53 +231,41 @@ export const CASE_STUDIES: CaseStudy[] = [
     "title": "Product Foundations for C&A's WhatsApp Commerce Channel",
     "subtitle": "C&A Brasil - WhatsApp Business Strategy",
     "role": "Product Manager",
-    "summary": "Launched one of Brazil's earliest enterprise WhatsApp Business API deployments in fashion retail, integrating Salesforce Marketing Cloud for order notifications and lifecycle messaging and establishing the channel as a retention and re-engagement lever. Defined the operational metrics and associate workflow foundations for the pilot. The channel's later commercial scale, including roughly half of C&A's R$1.17B FY2022 digital gross revenue, was a company and Sales/Commercial outcome after my C&A tenure ended in Aug 2020.",
-    "challenge": "In late 2019, WhatsApp was Brazil's dominant app, but no fashion retailer had scaled it as a sales channel. The Sales team wanted a feature-rich launch (AI chatbots, personalization) immediately, but the e-commerce platform (VTEX) lacked native integration. The challenge was defining a technically feasible MVP that could launch quickly without getting bogged down in unproven AI complexity.",
+    "summary": "While responsible for Checkout & Payments, I launched a WhatsApp Business API messaging integration with Salesforce Marketing Cloud for order notifications and lifecycle messages. Separately, I helped prepare C&A Brasil’s assisted-sales pilot by scoping the MVP, associate workflows and success measures. Sales and Commercial ran the pilot and owned the later rollout.",
+    "challenge": "Store associates needed a way to help shoppers with sizing, availability and checkout in WhatsApp. Sales wanted richer automation, but C&A’s e-commerce platform, VTEX, did not have a native integration for the proposed workflow. The first decision was what associates could test without building a chatbot.",
     "approach": [
       {
-        "title": "MVP Scope Definition",
-        "description": "Advocated for a 'human-first, tech-light' MVP. Instead of building complex chatbots, we focused on enabling store associates with basic tools: inventory lookup, link generation, and order attribution. This allowed for faster launch."
+        "title": "Scope an associate-led pilot",
+        "description": "Helped define a first version for inventory lookup, order processing and a basic associate dashboard. Deferred chatbot personalization and predictive inventory until there was evidence that shoppers would buy through a conversation."
       },
       {
-        "title": "Metrics Framework Design",
-        "description": "Defined success beyond just revenue: 'Conversation-to-Conversion' for sales quality, 'Response Time' for customer experience, and 'Orders per Associate' for operational efficiency. This balanced commercial goals with operational reality."
+        "title": "Check integration feasibility",
+        "description": "Mapped the API and inventory-sync constraints and specified how the proposed flow would hand off to checkout."
       },
       {
-        "title": "Technical Feasibility Assessment",
-        "description": "Mapped the gap between Sales ambitions and VTEX API capabilities. Created the integration specs for real-time inventory sync to prevent associates from selling out-of-stock items, a critical failure mode in manual sales."
-      },
-      {
-        "title": "Workflow Standardization",
-        "description": "Designed the standard operating procedure for associates: how to greet, how to share product cards, and when to transition to checkout. This ensured consistent brand voice across hundreds of decentralized store employees."
+        "title": "Define how to judge the pilot",
+        "description": "Defined measures for conversation-to-order conversion, response time and orders per associate, so Sales and Commercial could test buying behavior and associate workload together."
       }
     ],
     "outcomes": [
       {
-        "title": "Channel Launch",
-        "description": "Launched one of Brazil's earliest enterprise WhatsApp Business API deployments in fashion retail, with Salesforce Marketing Cloud integration for order notifications and lifecycle messaging."
+        "title": "Messaging Integration",
+        "description": "Launched the WhatsApp Business API integration with Salesforce Marketing Cloud for notifications and lifecycle messaging."
       },
       {
-        "title": "Retention Lever",
-        "description": "Established the channel as a retention and re-engagement lever, and defined the conversion and operational metrics framework and associate workflow foundations."
-      },
-      {
-        "title": "Later Company Outcome (post-tenure)",
-        "description": "After my C&A tenure ended in Aug 2020, the channel reached 50.2% of C&A digital gross revenue in FY2022, against total digital GMV of R$1.17B, +30% YoY, and 2x average order value vs. physical stores. Source: C&A 4Q22 release. These are company and Sales/Commercial results, not my personal outcomes."
+        "title": "Pilot Foundations",
+        "description": "Delivered MVP scope, associate workflows and a measurement plan. Sales and Commercial led the H1 2020 pilot and the later scale-up."
       }
     ],
     "keyMetric": {
-      "label": "WhatsApp Business API",
-      "value": "Launch & integration",
-      "description": "One of Brazil's earliest enterprise WhatsApp Business API deployments in fashion retail, with Salesforce Marketing Cloud integration for order notifications and lifecycle messaging."
+      "label": "Product contribution",
+      "value": "Pilot scope & measurement",
+      "description": "Technical requirements and associate workflows for the Sales and Commercial pilot."
     },
     "lessons": [
       {
-        "title": "Enablement vs. Ownership",
-        "description": "I launched the WhatsApp Business API deployment without owning the channel's P&L. It taught me the importance of setting strong technical and workflow foundations for commercial teams to build upon. The product contribution wasn't the sale itself, but making the sale scalable."
-      },
-      {
-        "title": "Timing is Strategic",
-        "description": "Launching the pilot prep in late 2019 seemed early, but it meant C&A was ready when the market shifted in 2020. Strategic foresight in product often looks like 'too early' until it's suddenly 'just in time'."
+        "title": "Test the service before automating it",
+        "description": "The pilot needed to show that associates could complete orders without disproportionate manual effort. That was the signal to look for before investing in more automation."
       }
     ],
     "slug": "whatsapp-commerce-brazil"

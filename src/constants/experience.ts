@@ -4,7 +4,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "Postscript",
     role: "Senior Product Manager",
-    period: "Dec 2024 – Aug 2026",
+    period: "Jan 2025 – Oct 2026",
     location: "Remote",
     description: [
       "Owned post-launch product direction and iteration of Infinity Testing, an AI-powered message optimization engine. Defined evaluation criteria across brand fit, predicted click-through rate, and earnings-per-message, while preserving merchant review before activation. Infinity Testing campaigns delivered a 28% increase in earnings-per-message.",
@@ -15,7 +15,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "FORVIA HELLA",
     role: "Senior Product Manager",
-    period: "Feb 2023 – Oct 2024",
+    period: "Mar 2023 – Nov 2024",
     location: "Berlin",
     description: [
       "Unified Faurecia's 15,000+ SKUs into HELLA Partner World's B2B catalog for 60,000+ workshops; the unified catalog delivered €12M+ in first-year cross-sell revenue.",
@@ -26,7 +26,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "Accenture Brasil (Natura & Co)",
     role: "Senior Product Manager / Digital Commerce",
-    period: "Sep 2020 – Nov 2022",
+    period: "Sep 2020 – Dec 2022",
     location: "São Paulo, BR",
     description: [
       "Drove a 45% increase in checkout conversion and a 15% reduction in cart abandonment for Natura Brazil, optimizing for a social commerce model where consultant-shared links were the primary acquisition path.",
@@ -37,12 +37,12 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "C&A Brasil",
     role: "Product Manager",
-    period: "Nov 2018 – Aug 2020",
+    period: "Sep 2018 – Aug 2020",
     location: "São Paulo, BR",
     description: [
-      "Boosted mobile checkout conversion by 28% and cut cart abandonment by 18% by repositioning installment pricing as the default display and redesigning a mobile-first checkout for 80%+ mobile traffic.",
+      "Improved mobile checkout and payment presentation, including making installment prices visible by default. The broader checkout programme increased conversion by 28% and reduced cart abandonment by 18%.",
       "Expanded payment methods with Boleto and Mercado Pago and reduced form fields from 12 to 7 with Google Maps address autocomplete, lifting input accuracy and checkout completion.",
-      "Established the product foundation for one of Brazil's earliest enterprise WhatsApp Business API deployments in fashion retail, enabling 800+ store associates with inventory lookup, link generation, and order attribution specs for VTEX."
+      "Launched a WhatsApp Business API integration with Salesforce Marketing Cloud for order notifications and lifecycle messaging. Separately, scoped the associate workflows and measurement plan for the WhatsApp commerce pilot led by Sales and Commercial."
     ]
   }
 ];
